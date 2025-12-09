@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>🌍 Descubra o Seu Mundo</title>
+
+    <!-- 1. Favicon -->
+    <link rel="icon" type="image/png"
+          href="https://edube.org/uploads/media/default/0001/04/web-favicon.png">
+
+    <!-- 2. Link para o arquivo JS externo -->
+    
+    <script src="script.js" defer></script>
+
+
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 20px;
+        }
+
+        img {
+            max-width: 100%;
+        }
+
+        h1 {
+            font-size: 2rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- 3. Título com emoji de globo terrestre -->
+    <h1>Descubra o Seu Mundo &#x1F30D;</h1>
+
+    <p>Clique nos continentes ou utilize o botão abaixo para descobrir onde você está e aprender mais sobre o nosso planeta.</p>
+
+    <!-- 4. Botão de Geolocalização -->
+    <button id="getLocation">Descobrir Localização</button>
+
+    <br><br>
+
+    <!-- 5. Mapa Interativo -->
+    <img src="https://edube.org/uploads/media/default/0001/04/continents.jpg"
+         alt="Mapa-Múndi" usemap="#continentes">
+
+    <map name="continentes">
+
+        <!-- América do Norte -->
+        <area 
+            alt="América do Norte"
+            title="América do Norte"
+            id="america-norte"
+            shape="rect"
+            coords="386,283,41,17"
+            href="javascript:void(0);">
+
+        <!-- América do Sul -->
+        <area 
+            alt="América do Sul"
+            title="América do Sul"
+            id="america-sul"
+            shape="rect"
+            coords="209,501,358,288"
+            href="javascript:void(0);">
+
+        <!-- Europa -->
+        <area 
+            alt="Europa"
+            title="Europa"
+            id="europa"
+            shape="rect"
+            coords="391,68,505,217"
+            href="javascript:void(0);">
+
+        <!-- África -->
+        <area 
+            alt="África"
+            title="África"
+            id="africa"
+            shape="rect"
+            coords="533,217,387,448"
+            href="javascript:void(0);">
+
+        <!-- Ásia -->
+        <area 
+            alt="Ásia"
+            title="Ásia"
+            id="asia"
+            shape="rect"
+            coords="893,153,506,1"
+            href="javascript:void(0);">
+
+        <!-- Austrália e Oceania -->
+        <area 
+            alt="Austrália e Oceania"
+            title="Austrália e Oceania"
+            id="australia-oceania"
+            shape="rect"
+            coords="679,353,872,480"
+            href="javascript:void(0);">
+
+    </map>
+
+</body>
+</html>
